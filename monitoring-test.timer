@@ -1,0 +1,10 @@
+[Unit]
+Description=Run 'test' process monitor every minute
+
+[Timer]
+OnBootSec=1min
+OnCalendar=*:0/1
+Unit=monitoring-test.service
+
+[Install]
+WantedBy=timers.target
